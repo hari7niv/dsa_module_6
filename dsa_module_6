@@ -14,8 +14,8 @@ To write a JAVA program To determine the minimum value (e.g., lowest heartbeat),
 ```java
 /*
 Program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
-Developed by: Akash M
-Register Number : 212224230013
+Developed by: Hari Nivedhan P
+Register Number : 212224220031
 */
 import java.util.*;
 
